@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class ="form">
+        <h2>Personal information form</h2>
+
+        <form id="userForm" enctype="multipart/form-data">
+            <label for="firstname">firstName:</label>
+            <input type="text" id="firstname" name="firstname" required>
+            <label for="Middlename">middlename:</label>
+            <input type="text" id="middlename" name="middlename" required>
+            <label for="lastname">lastname:</label>
+            <input type="text" id="lastname" name="lastname" required>
+            <label for="photo">photo:</label>
+            <input type="file" id="photo" name="photo" accept="image/*">
+            <label for="dob">Date of birth:</label>
+            <input type="text" id="dob" name="dob" required>
+            <label for="birthlocation">Birth location:</label>
+            <input type="text" id="birthlocation" name="birthlocation" maxlength="64">
+
+            <label>Sex/Gender:</label>
+            <input type="text" id:"male" name="gender" value="Male" required>
+            <label for ="male">Male</label>
+            <input type="text" id:"female" name="gender" value="Female" required>
+            <label for ="female">Female</label>
+            <label for="civilStatus">Civil Status:</label>
+            <select id="civilStatus" id="civilStatus" name="civilStatus" required>
+                <option value = "">Select...</option>
+                <option value = "single">Single</option>
+                <option value = "married">Married</option>
+                <option value = "divorced">divorced</option>
+            </select>
+
+            <label for ="nationality">nationality:</label>
+            <input type ="text" id="nationality" name="nationality" required>
+            <label for ="religion">religion:</label>
+            <input type ="religion" id="religion" name="religion" maxlength="64">
+            <label for ="contactNumber">contactnumber :</label>
+            <input type ="tel" id="contactNumber" name="contactNumber" maxlength="20" required>
+            <label for ="email">email:</label>
+            <input type ="text" id="email" name="email" required>
+            <label for ="homeAddress">home address:</label>
+            <textarea id="homeAddress" name="homeAddress" rows="3"></textarea>
+            <label for ="emergencyName">emergency contact name:</label>
+            <input type ="text" id="emergencyName" name="emergencyName" required>
+            <label for ="emergencyRelationship">relationship:</label>
+            <input type ="text" id="emergencyName" name="emergencyName" required>
+            <label for ="emergencyContact">emergency contact:</label>
+
+            <input type ="tel" id="emergencyContact" name="emergencyContact" maxlength="20" required>
+            <label for ="username">username:</label>
+            <input type ="text" id="username" name="username" maxlength="64" required>
+            <label for ="password">password:</label>
+            <input type ="text" id="password" name="password" maxlength="64" required>
+            <label for ="confirmPassword">confirm password:</label>
+            <input type ="text" id="confirmPassword" name="confirmPassword" maxlength="64" required>
+            <button type="submit">Submit</button>
+
+        </form>    
+
+    </div>
+</body>
+</html>

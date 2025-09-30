@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Information</title>
+    <link rel="stylesheet" href="styles.css">   
+</head>
+<body>
+    <div class="output">
+        <h2> Personal Information</h2>
+        
+        <div class="photo-container">
+            <img id="outPhoto" alt="Uploaded Photo">
+        </div>
+
+        <div class="info-group">
+            <span class="info-label">Full Name:</span>
+            <span class="info-value" id="outFullName"></span>
+        </div>
+
+        <div class="info-group">
+            <span class="info-label">Date of Birth:</span>
+            <span class="info-value" id="outDob"></span>
+        </div>
+
+        <div class="info-group">
+            <span class="info-label">Birth Location:</span>
+            <span class="info-value" id="outBirthLocation"></span>
+        </div>
+
+        <div class="info-group">
+            <span class="info-label">Sex/Gender:</span>
+            <span class="info-value" id="outGender"></span>
+        </div>
+
+        <div class="info-group">
+            <span class="info-label">Civil Status:</span>
+            <span class="info-value" id="outCivilStatus"></span>
+        </div>
+
+        <div class="info-group">
+            <span class="info-label">Nationality:</span>
+            <span class="info-value" id="outNationality"></span>
+        </div>
+
+        <div class="info-group">
+            <span class="info-label">Religion:</span>
+            <span class="info-value" id="outReligion"></span>
+        </div>
+
+        <div class="info-group">
+            <span class="info-label">Contact Number:</span>
+            <span class="info-value" id="outContactNumber"></span>
+        </div>
+
+        <div class="info-group">
+            <span class="info-label">Email Address:</span>
+            <span class="info-value" id="outEmail"></span>
+        </div>
+
+        <div class="info-group">
+            <span class="info-label">Home Address:</span>
+            <span class="info-value" id="outHomeAddress"></span>
+        </div>
+
+        <div class="emergency-info">
+            <h3 style="margin-top: 0; color: #e65100;">Emergency Contact</h3>
+            <div style="margin-left: 15px;">
+                <div><span class="info-label">Name:</span> <span class="info-value" id="outEmergencyName"></span></div>
+                <div><span class="info-label">Relationship:</span> <span class="info-value" id="outEmergencyRelationship"></span></div>
+                <div><span class="info-label">Contact:</span> <span class="info-value" id="outEmergencyContact"></span></div>
+            </div>
+        </div>
+
+        <div class="info-group">
+            <span class="info-label">Username:</span>
+            <span class="info-value" id="outUsername"></span>
+        </div>
+    
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    document.getElementById("outFullName").textContent =
+      `${params.get("firstName") || ""} ${params.get("middleName") || ""} ${params.get("lastName") || ""}`;
+    document.getElementById("outDob").textContent = params.get("dob");
+    document.getElementById("outBirthLocation").textContent = params.get("birthLocation");
+    document.getElementById("outGender").textContent = params.get("gender");
+    document.getElementById("outCivilStatus").textContent = params.get("civilStatus");
+    document.getElementById("outNationality").textContent = params.get("nationality");
+    document.getElementById("outReligion").textContent = params.get("religion");
+    document.getElementById("outContactNumber").textContent = params.get("contactNumber");
+    document.getElementById("outEmail").textContent = params.get("email");
+    document.getElementById("outHomeAddress").textContent = params.get("homeAddress");
+    document.getElementById("outEmergencyName").textContent = params.get("emergencyName");
+    document.getElementById("outEmergencyRelationship").textContent = params.get("emergencyRelationship");
+    document.getElementById("outEmergencyContact").textContent = params.get("emergencyContact");
+    document.getElementById("outUsername").textContent = params.get("username");
+
+    if (params.get("photo")) {
+      document.getElementById("outPhoto").src = params.get("photo");
+    } else {
+      document.getElementById("outPhoto").alt = "No photo uploaded";
+    }
+
+    </script>
+</body>
+</html>
